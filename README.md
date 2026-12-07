@@ -58,8 +58,8 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 
 | Project | Description | Language | ⭐ Stars | 🍴 Forks | Last Push |
 |:---|:---|:---:|:---:|:---:|:---:|
-| [**OpenClipX**](https://github.com/CycloneAddons/OpenClipX) | An open-source, ultra-lightweight, self-hosted alternative to OpenClip Turn long-form videos into dynamically… | `TypeScript` | 0 | 0 | Nov 2026 |
-| [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | 10 | 8 | May 2026 |
+| [**OpenClipX**](https://github.com/CycloneAddons/OpenClipX) | An open-source, ultra-lightweight, self-hosted alternative to OpenClip Turn long-form videos into dynamically… | `TypeScript` | 1 | 0 | Nov 2026 |
+| [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | 11 | 8 | Nov 2026 |
 | [**spotify-token-generator**](https://github.com/CycloneAddons/spotify-token-generator) · [↗ Live](https://spotify-tokener-api.vercel.app/api/getToken) | Generate Spotify Web Player anonymous access tokens through reverse-engineered authentication flows. | `JavaScript` | 8 | 2 | Oct 2026 |
 | [**battery-protector**](https://github.com/CycloneAddons/battery-protector) · [↗ Live](https://batteryprotector.me) | Battery Protector is a lightweight software for Windows that alerts the user when the battery reaches 80% and… | `CSS` | 3 | 1 | Jan 2025 |
 | [**ytora**](https://github.com/CycloneAddons/ytora) | A fast, standalone YouTube & YouTube Music downloader and Innertube extraction library written in strict… | `TypeScript` | 0 | 0 | Nov 2026 |
@@ -68,12 +68,12 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 
 | Rank | Repository | Description | Language | ⭐ Stars | 🍴 Forks | Last Push |
 |:---:|:---|:---|:---:|:---:|:---:|:---:|
-| 🥇 | [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | **10** | **8** | May 2026 |
+| 🥇 | [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | **11** | **8** | Nov 2026 |
 | 🥈 | [**spotify-token-generator**](https://github.com/CycloneAddons/spotify-token-generator) · [↗ Live](https://spotify-tokener-api.vercel.app/api/getToken) | Generate Spotify Web Player anonymous access tokens through reverse-engineered authentication flows. | `JavaScript` | **8** | **2** | Oct 2026 |
 | 🥉 | [**battery-protector**](https://github.com/CycloneAddons/battery-protector) · [↗ Live](https://batteryprotector.me) | Battery Protector is a lightweight software for Windows that alerts the user when the battery reaches 80% and… | `CSS` | **3** | **1** | Jan 2025 |
-| `#4` | [**Instagram-Bot**](https://github.com/CycloneAddons/Instagram-Bot) | Advanced Instagram bot powered by instagram.js and the unofficial Instagram API, featuring AI chat and image… | `JavaScript` | **1** | **1** | Jan 2025 |
-| `#5` | [**Discord-OAuth2-Token-Revoker**](https://github.com/CycloneAddons/Discord-OAuth2-Token-Revoker) | A simple one-click DevTools console script to revoke all authorized OAuth2 applications (third-party apps)… | `JavaScript` | **1** | **0** | Mar 2026 |
-| `#6` | [**Whatsapp-Private-Api**](https://github.com/CycloneAddons/Whatsapp-Private-Api) | _No description provided._ | `JavaScript` | **1** | **0** | Mar 2025 |
+| `#4` | [**Anaconda**](https://github.com/CycloneAddons/Anaconda) | Anaconda is making a comeback! A 100% free Discord bot, shaped by community suggestions. 100+ GitHub stars unlock… | — | **2** | **0** | Nov 2026 |
+| `#5` | [**Instagram-Bot**](https://github.com/CycloneAddons/Instagram-Bot) | Advanced Instagram bot powered by instagram.js and the unofficial Instagram API, featuring AI chat and image… | `JavaScript` | **1** | **1** | Jan 2025 |
+| `#6` | [**OpenClipX**](https://github.com/CycloneAddons/OpenClipX) | An open-source, ultra-lightweight, self-hosted alternative to OpenClip Turn long-form videos into dynamically… | `TypeScript` | **1** | **0** | Nov 2026 |
 <!-- PROJECTS:END -->
 
 <div align="right">
