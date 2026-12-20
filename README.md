@@ -98,11 +98,20 @@ Built an end-to-end multimodal AI platform uniting voice conversations, multilin
 
 ### MeshPay — Offline Payment Wallet
 
-Engineered an offline **QR and Bluetooth-based payment platform** enabling peer-to-peer transactions without active internet connectivity.
+Engineered an offline **QR and Bluetooth-based payment platform** enabling peer-to-peer transactions without active internet connectivity as part of **Team Discrete**.
 
 | Event | Placement |
 |:---|:---|
 | **Gradient Rush Hackathon** | 🥇 1st Place Winner |
+
+### [Radon](https://github.com/Apres-Tech/Radon) — Multi-Agent Reinforcement Learning System
+
+Built an autonomous multi-agent reinforcement learning system for competitive cave-navigation, combat, and resource-hunting environments as part of **Team Discrete**.
+
+| Event | Host | Placement |
+|:---|:---|:---|
+| **Hack on Holiday (2026)** | Scaler School of Technology (Reinforce Club) | 🥇 1st Place Winner |
+
 
 ### 🌟 Leadership & Product Milestones
 
