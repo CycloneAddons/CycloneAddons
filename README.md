@@ -62,7 +62,7 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 | [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | 12 | 10 | Nov 2026 |
 | [**spotify-token-generator**](https://github.com/CycloneAddons/spotify-token-generator) · [↗ Live](https://spotify-tokener-api.vercel.app/api/getToken) | Generate Spotify Web Player anonymous access tokens through reverse-engineered authentication flows. | `JavaScript` | 11 | 2 | Oct 2026 |
 | [**battery-protector**](https://github.com/CycloneAddons/battery-protector) · [↗ Live](https://batteryprotector.me) | Battery Protector is a lightweight software for Windows that alerts the user when the battery reaches 80% and… | `CSS` | 3 | 1 | Jan 2025 |
-| [**ytora**](https://github.com/CycloneAddons/ytora) | A fast, standalone YouTube & YouTube Music downloader and Innertube extraction library written in strict… | `TypeScript` | 0 | 0 | Nov 2026 |
+| [**ytora**](https://github.com/CycloneAddons/ytora) | A fast, standalone YouTube & YouTube Music downloader and Innertube extraction library written in strict… | `TypeScript` | 1 | 0 | Dec 2026 |
 
 ### 🔥 Top Starred & Forked Repositories
 
