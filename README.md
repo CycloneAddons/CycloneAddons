@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=200&section=header&text=Deepesh%20Chakravarti&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=CycloneAddons&descAlignY=55&descSize=17" alt="Deepesh Chakravarti Banner" width="100%" />
 
 <a href="https://github.com/CycloneAddons">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineer+%26+Backend+Developer;Building+OpenClipX+%26+ytora+in+TypeScript;Discord+%26+Telegram+Automation+at+Scale;Reverse+Engineering+%26+Lightweight+CLI+Tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Software+Engineer+%26+Backend+Developer;Reverse+Engineering+Google+ML+Kit+in+C%2B%2B20;Building+OpenClipX+%26+ytora+in+TypeScript;Discord+%26+Telegram+Automation+at+Scale" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,7 +25,7 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 |:---|:---|:---|
 | 🎬 **AI & Media Tooling** | Low-RAM self-hosted AI video clipping, Innertube extraction & audio codecs | [`OpenClipX`](https://github.com/CycloneAddons/OpenClipX) · [`ytora`](https://github.com/CycloneAddons/ytora) · [`lavalink-track-codec`](https://github.com/CycloneAddons/lavalink-track-codec) |
 | 🤖 **Bots & Community Infra** | High-scale Discord & Telegram bots, esports automation & cloud file sharing | [`Quotient-Legacy`](https://github.com/CycloneAddons/Quotient-Legacy) · [`Cybrox-Cloud-Bot`](https://github.com/CycloneAddons/Cybrox-Cloud-Bot) · [`Instagram-Bot`](https://github.com/CycloneAddons/Instagram-Bot) |
-| 🔍 **Reverse Engineering & Utils** | Auth flow analysis, token extractors & lightweight desktop utilities | [`spotify-token-generator`](https://github.com/CycloneAddons/spotify-token-generator) ·  [`apple-music-token-scraper`](https://github.com/CycloneAddons/apple-music-token-scraper) · [`and more hidden...`](https://github.com/CycloneAddons) |
+| 🔍 **Reverse Engineering & Native Runtimes** | Clean-room ML Kit TFLite/FlatBuffer C++20 runtimes, auth flow analysis & token extractors | [`mlkit-textrecognition`](https://github.com/CycloneAddons/mlkit-textrecognition) · [`spotify-token-generator`](https://github.com/CycloneAddons/spotify-token-generator) · [`apple-music-token-scraper`](https://github.com/CycloneAddons/apple-music-token-scraper) |
 | 🚀 **Ventures & Leadership** | Community engineering, product architecture & hackathon-winning builds | **Founder**, [Zenkai HQ](https://zenkaix.dev/invite) · **Former Co-Founder**, GFXMETA Esports *(Acquired)* |
 
 <details>
@@ -42,12 +42,30 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
     "Open Source Builder",
     "Reverse Engineer"
   ],
-  "core_stack": ["TypeScript", "Node.js", "Python", "Rust", "React", "PostgreSQL", "MongoDB"],
+  "core_stack": ["TypeScript", "Node.js", "C++20", "Python", "Rust", "React", "PostgreSQL", "MongoDB"],
   "philosophy": "Ship lean, fast tools that punch well above their resource footprint."
 }
 ```
  
 </details>
+
+---
+
+## 🔥 Spotlight: Reverse-Engineered Native AI
+
+<table>
+  <tr>
+    <td width="96" align="center">
+      <a href="https://github.com/CycloneAddons/mlkit-textrecognition">
+        <img src="https://raw.githubusercontent.com/CycloneAddons/mlkit-textrecognition/main/icon.svg" alt="mlkit-textrecognition" width="72" height="72" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/CycloneAddons/mlkit-textrecognition">mlkit-textrecognition</a></strong> — <em>Reverse-Engineered Google ML Kit Text Recognition for Node.js</em><br/>
+      Runs Android's <code>Taser</code> RPN detector &amp; <code>GOCR</code> Conv-LSTM CTC models natively in <strong>C++20 Node-API</strong> with runtime <strong>AVX2/FMA</strong> dispatch — 100% offline, zero cloud calls, and 1:1 multi-script support for <strong>Latin, Chinese, Korean, Japanese &amp; Devanagari</strong>.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -119,7 +137,7 @@ Built an autonomous multi-agent reinforcement learning system for competitive ca
 |:---|:---|:---|
 | **Zenkai HeadQuarters** | Founder | Developer community, automation tooling & collaborative projects ([Join Discord](https://zenkaix.dev/invite)) |
 | **GFXMETA ESPORTS** | Former Co-Founder | Built and scaled competitive esports operations *(Acquired)* |
-| **Quo / Anaconda / Neolize** | Developer | large-scale Discord esports management for scrims & tournaments & ai points table... |
+| **Quo / Anaconda / Neolize** | Developer | Large-scale Discord esports management for scrims, tournaments & AI points tables |
 
 ---
 
@@ -127,7 +145,7 @@ Built an autonomous multi-agent reinforcement learning system for competitive ca
 
 | Domain | Technologies |
 |:---|:---|
-| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) |
 | **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-0284c7?style=flat-square&logo=fastapi&logoColor=white) |
 | **Frontend & UI** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 | **Databases & Infra** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
