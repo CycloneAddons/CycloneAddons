@@ -102,34 +102,11 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 
 ## 🏆 Hackathons, Competitions & Milestones
 
-### TalkGPT (2023) — Multimodal AI Assistant
-
-Built an end-to-end multimodal AI platform uniting voice conversations, multilingual speech-to-text, AI image generation, realistic text-to-speech, and real-time intelligence in one assistant years before these capabilities became mainstream.
-
-| Competition Level | Placement |
-|:---|:---|
-| **School Level** | 🥇 1st Place |
-| **District Level** | 🥇 1st Place |
-| **State Level (Final)** | 🥉 3rd Place |
-
-> 🎖️ **Recognition:** Awarded a **7-day government-sponsored educational trip to Delhi**.
-
-### MeshPay — Offline Payment Wallet
-
-Engineered an offline **QR and Bluetooth-based payment platform** enabling peer-to-peer transactions without active internet connectivity as part of **Team Discrete**.
-
-| Event | Placement |
-|:---|:---|
-| **Gradient Rush Hackathon** | 🥇 1st Place Winner |
-
-### [Radon](https://github.com/Apres-Tech/Radon) — Multi-Agent Reinforcement Learning System
-
-Built an autonomous multi-agent reinforcement learning system for competitive cave-navigation, combat, and resource-hunting environments as part of **Team Discrete**.
-
-| Event | Host | Placement |
-|:---|:---|:---|
-| **Hack on Holiday (2026)** | Scaler School of Technology (Reinforce Club) | 🥇 1st Place Winner |
-
+| Project | Event / Organizer | Placement & Recognition | Overview |
+|:---|:---|:---|:---|
+| **TalkGPT** *(2023)* · [▶ Video](https://www.youtube.com/watch?v=a-HqBYV4rEU) | **राज्य स्तरीय कौशल प्रदर्शनी** *(State-Level Skill Exhibition)* | 🥇 **1st** School · 🥇 **1st** District · 🥉 **3rd** State<br/><sub>🎖️ Awarded a 7-day govt-sponsored educational trip to Delhi</sub> | End-to-end multimodal AI assistant uniting voice chat, multilingual STT, image generation, and realistic TTS |
+| **MeshPay** *(Team Discrete)* | **Gradient Rush Hackathon** | 🥇 **1st Place Winner** | Offline QR & Bluetooth peer-to-peer payment wallet without active internet connectivity |
+| [**Radon**](https://github.com/Apres-Tech/Radon) *(Team Discrete)* | **Hack on Holiday (2026)** · *Scaler School of Technology (Reinforce Club)* | 🥇 **1st Place Winner** | Autonomous multi-agent reinforcement learning system for cave navigation, combat & resource hunting |
 
 ### 🌟 Leadership & Product Milestones
 
