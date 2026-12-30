@@ -77,7 +77,7 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 | Project | Description | Language | ⭐ Stars | 🍴 Forks | Last Push |
 |:---|:---|:---:|:---:|:---:|:---:|
 | [**OpenClipX**](https://github.com/CycloneAddons/OpenClipX) | An open-source, ultra-lightweight, self-hosted alternative to OpenClip Turn long-form videos into dynamically… | `TypeScript` | 2 | 0 | Nov 2026 |
-| [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | 12 | 10 | Dec 2026 |
+| [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | 12 | 12 | Dec 2026 |
 | [**spotify-token-generator**](https://github.com/CycloneAddons/spotify-token-generator) · [↗ Live](https://spotify-tokener-api.vercel.app/api/getToken) | Generate Spotify Web Player anonymous access tokens through reverse-engineered authentication flows. | `JavaScript` | 11 | 2 | Oct 2026 |
 | [**battery-protector**](https://github.com/CycloneAddons/battery-protector) · [↗ Live](https://batteryprotector.me) | Battery Protector is a lightweight software for Windows that alerts the user when the battery reaches 80% and… | `CSS` | 3 | 1 | Jan 2025 |
 | [**ytora**](https://github.com/CycloneAddons/ytora) | A fast, standalone YouTube & YouTube Music downloader and Innertube extraction library written in strict… | `TypeScript` | 1 | 0 | Dec 2026 |
@@ -86,10 +86,10 @@ I'm **Deepesh Chakravarti** (`@CycloneAddons`) — a developer, open-source buil
 
 | Rank | Repository | Description | Language | ⭐ Stars | 🍴 Forks | Last Push |
 |:---:|:---|:---|:---:|:---:|:---:|:---:|
-| 🥇 | [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | **12** | **10** | Dec 2026 |
+| 🥇 | [**Quotient-Legacy**](https://github.com/CycloneAddons/Quotient-Legacy) | A maintained legacy fork of Quotient, the open-source Discord bot for esports management, scrims, tournaments… | `Python` | **12** | **12** | Dec 2026 |
 | 🥈 | [**spotify-token-generator**](https://github.com/CycloneAddons/spotify-token-generator) · [↗ Live](https://spotify-tokener-api.vercel.app/api/getToken) | Generate Spotify Web Player anonymous access tokens through reverse-engineered authentication flows. | `JavaScript` | **11** | **2** | Oct 2026 |
 | 🥉 | [**battery-protector**](https://github.com/CycloneAddons/battery-protector) · [↗ Live](https://batteryprotector.me) | Battery Protector is a lightweight software for Windows that alerts the user when the battery reaches 80% and… | `CSS` | **3** | **1** | Jan 2025 |
-| `#4` | [**mlkit-textrecognition**](https://github.com/CycloneAddons/mlkit-textrecognition) | Reverse-engineered Google ML Kit Text Recognition for Node.js — runs Android's Taser/GOCR TFLite & FlatBuffer… | `C++` | **2** | **0** | Dec 2026 |
+| `#4` | [**mlkit-textrecognition**](https://github.com/CycloneAddons/mlkit-textrecognition) | Reverse-engineered Google ML Kit Text Recognition for Node.js — runs Android's Taser/GOCR TFLite & FlatBuffer… | `C++` | **3** | **0** | Dec 2026 |
 | `#5` | [**Anaconda**](https://github.com/CycloneAddons/Anaconda) | Anaconda is making a comeback! A 100% free Discord bot, shaped by community suggestions. 100+ GitHub stars unlock… | — | **2** | **0** | Nov 2026 |
 | `#6` | [**OpenClipX**](https://github.com/CycloneAddons/OpenClipX) | An open-source, ultra-lightweight, self-hosted alternative to OpenClip Turn long-form videos into dynamically… | `TypeScript` | **2** | **0** | Nov 2026 |
 <!-- PROJECTS:END -->
